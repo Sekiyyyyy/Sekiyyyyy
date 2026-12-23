@@ -1,32 +1,27 @@
 <div align="center">
-    <img width="100%" src="hero.svg" />
-<br/>
-</div>
 
-<div align="center">
-    <img width="90%" src="terminal.svg" />
-</div>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="Hi, I&#x27;m Rizky Alfianno"></picture>
 
-<div align="center">
-    <img src="tech.svg" width="100%"/>
-</div>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-l-dark.svg"><img src="assets/social-l-light.svg" width="24.560%" alt=""></picture><a href="https://instagram.com/rzky_noo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-1-dark.svg"><img src="assets/social-1-light.svg" width="18.836%" alt="instagram"></picture></a><a href="https://www.tiktok.com/@detakaraa_"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-2-dark.svg"><img src="assets/social-2-light.svg" width="15.488%" alt="tiktok"></picture></a><a href="https://discord.gg/4T67y6P5z"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-3-dark.svg"><img src="assets/social-3-light.svg" width="16.552%" alt="discord"></picture></a><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-r-dark.svg"><img src="assets/social-r-light.svg" width="24.560%" alt=""></picture>
 
-<div align="center">
-    <img src="js.svg" height="43"/>&nbsp;
-    <img src="react.svg" height="43"/>&nbsp;
-    <img src="tailwind.svg" height="43"/>&nbsp;
-    <img src="php.svg" height="43"/>&nbsp;
-    <img src="laravel.svg" height="43"/>&nbsp;
-    <img src="python.svg" height="43"/>&nbsp;
-    <img src="node.svg" height="43"/>&nbsp;
-    <img src="ts.svg" height="43"/>&nbsp;
-</div>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg"><img src="assets/about-light.svg" width="100%" alt="About me"></picture>
 
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="Tech stack"></picture>
 
-<div align="center">
-    <img width="100%" src="header.svg" />
-    <br/>
-    <a href="https://instagram.com/rzky_noo"><img src="instagram.svg" height="68"/></a>&nbsp;
-    <a href="https://www.tiktok.com/@detakaraa_"><img src="tiktok.svg" height="68"/></a>&nbsp;
-    <a href="https://discord.gg/4T67y6P5z"><img src="discord.svg" height="68"/></a>&nbsp;
+<a href="https://github.com/Sekiyyyyy/Wavly"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-wavly-dark.svg"><img src="assets/project-wavly-light.svg" width="49%" alt="Wavly"></picture></a>&nbsp;<a href="https://github.com/Sekiyyyyy/Cove"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-cove-dark.svg"><img src="assets/project-cove-light.svg" width="49%" alt="Cove"></picture></a>
+
+<a href="https://github.com/Sekiyyyyy/AFRS"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-afrs-dark.svg"><img src="assets/project-afrs-light.svg" width="49%" alt="AFRS"></picture></a>&nbsp;<a href="https://github.com/Sekiyyyyy/project-pkl"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-project-pkl-dark.svg"><img src="assets/project-project-pkl-light.svg" width="49%" alt="project-pkl"></picture></a>
+
+<a href="https://github.com/Sekiyyyyy/undangan-khitanan"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-undangan-khitanan-dark.svg"><img src="assets/project-undangan-khitanan-light.svg" width="49%" alt="undangan-khitanan"></picture></a>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="GitHub activity"></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/streak-dark.svg"><img src="assets/streak-light.svg" width="100%" alt="Streak"></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/wave-dark.svg"><img src="assets/wave-light.svg" width="100%" alt=""></picture>
+
+<a href="https://rizky-alfianno.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-1-dark.svg"><img src="assets/button-1-light.svg" width="auto" alt="My website"></picture></a>&nbsp;&nbsp;<a href="https://github.com/Sekiyyyyy?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-2-dark.svg"><img src="assets/button-2-light.svg" width="auto" alt="All repositories"></picture></a>
+
+<a href="https://metawka.github.io/expressive-profile/?from=Sekiyyyyy"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/credit-dark.svg"><img src="assets/credit-light.svg" width="auto" alt="Made with Expressive Profile"></picture></a>
+
 </div>
