@@ -1,17 +1,17 @@
 {
- "key": "dc575868",
+ "key": "643f4903",
  "stars": 16,
- "contributions": 967,
+ "contributions": 975,
  "repos": 7,
  "followers": 14,
  "languages": [
   [
    "Kotlin",
-   10967169
+   10967422
   ],
   [
    "TypeScript",
-   1914062
+   1914418
   ],
   [
    "C++",
@@ -22,12 +22,12 @@
    205499
   ],
   [
-   "Go",
-   146096
+   "JavaScript",
+   171595
   ],
   [
-   "JavaScript",
-   132803
+   "Go",
+   148096
   ],
   [
    "HTML",
@@ -131,7 +131,7 @@
     "today": false
    },
    {
-    "c": 9,
+    "c": 17,
     "day": 24,
     "today": true
    },
