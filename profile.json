@@ -96,6 +96,19 @@
             "label": "Node.js"
           }
         ]
+      },
+      {
+        "title": "Desktop & Mobile",
+        "items": [
+          {
+            "icon": "brand:rust",
+            "label": "Rust"
+          },
+          {
+            "icon": "brand:kotlin",
+            "label": "Kotlin"
+          }
+        ]
       }
     ]
   },
