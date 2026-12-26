@@ -81,10 +81,6 @@
           {
             "icon": "brand:threedotjs",
             "label": "Three.js"
-          },
-          {
-            "icon": "brand:gsap",
-            "label": "GSAP"
           }
         ]
       },
