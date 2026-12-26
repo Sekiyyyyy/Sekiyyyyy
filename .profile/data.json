@@ -1,8 +1,8 @@
 {
- "key": "5eb8f30c",
+ "key": "309ff295",
  "stars": 16,
- "contributions": 997,
- "repos": 7,
+ "contributions": 1007,
+ "repos": 9,
  "followers": 14,
  "languages": [
   [
@@ -141,7 +141,7 @@
     "today": false
    },
    {
-    "c": 2,
+    "c": 12,
     "day": 26,
     "today": true
    }
@@ -178,6 +178,24 @@
    "fork": false,
    "stars": 1,
    "language": "CSS",
+   "topics": []
+  },
+  {
+   "name": "Mathrix",
+   "url": "https://github.com/Sekiyyyyy/Mathrix",
+   "text": "Math practice on a chain of 3D toy islands. Seven islands, seven ways to play.",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "Quillow",
+   "url": "https://github.com/Sekiyyyyy/Quillow",
+   "text": "A cozy 3D classroom quiz game",
+   "fork": false,
+   "stars": 0,
+   "language": null,
    "topics": []
   },
   {
