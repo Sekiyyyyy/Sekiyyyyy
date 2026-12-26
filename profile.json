@@ -102,13 +102,27 @@
   "projects": {
     "source": "manual",
     "repos": [
+      "Quillow",
+      "Mathrix",
       "Wavly",
       "Cove",
+      "beringin-smart",
       "AFRS",
       "project-pkl",
       "undangan-khitanan"
     ],
     "overrides": {
+      "Quillow": {
+        "text": "Cozy 3D classroom quiz game. Join with a code, race to the podium.",
+        "icon": "sports_esports"
+      },
+      "Mathrix": {
+        "text": "Math practice on a chain of 3D toy islands. Seven ways to play.",
+        "icon": "deployed_code"
+      },
+      "beringin-smart": {
+        "text": "Facility reports for web and mobile, built with Ionic and Laravel."
+      },
       "Wavly": {
         "text": "Music, effortlessly fluid. Streaming for Web, Windows and Android.",
         "icon": "music_note"
