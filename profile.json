@@ -71,13 +71,25 @@
             "label": "React"
           },
           {
+            "icon": "brand:nextdotjs",
+            "label": "Next.js"
+          },
+          {
             "icon": "brand:tailwindcss",
             "label": "Tailwind CSS"
+          },
+          {
+            "icon": "brand:threedotjs",
+            "label": "Three.js"
+          },
+          {
+            "icon": "brand:gsap",
+            "label": "GSAP"
           }
         ]
       },
       {
-        "title": "Backend",
+        "title": "Backend & Data",
         "items": [
           {
             "icon": "brand:php",
@@ -88,12 +100,24 @@
             "label": "Laravel"
           },
           {
+            "icon": "brand:nodedotjs",
+            "label": "Node.js"
+          },
+          {
+            "icon": "brand:go",
+            "label": "Go"
+          },
+          {
             "icon": "brand:python",
             "label": "Python"
           },
           {
-            "icon": "brand:nodedotjs",
-            "label": "Node.js"
+            "icon": "brand:mysql",
+            "label": "MySQL"
+          },
+          {
+            "icon": "brand:postgresql",
+            "label": "PostgreSQL"
           }
         ]
       },
@@ -105,8 +129,45 @@
             "label": "Rust"
           },
           {
+            "icon": "brand:tauri",
+            "label": "Tauri"
+          },
+          {
             "icon": "brand:kotlin",
             "label": "Kotlin"
+          },
+          {
+            "icon": "brand:flutter",
+            "label": "Flutter"
+          },
+          {
+            "icon": "brand:ionic",
+            "label": "Ionic"
+          }
+        ]
+      },
+      {
+        "title": "Tools",
+        "items": [
+          {
+            "icon": "brand:git",
+            "label": "Git"
+          },
+          {
+            "icon": "brand:docker",
+            "label": "Docker"
+          },
+          {
+            "icon": "brand:vite",
+            "label": "Vite"
+          },
+          {
+            "icon": "brand:cloudflare",
+            "label": "Cloudflare"
+          },
+          {
+            "icon": "brand:vercel",
+            "label": "Vercel"
           }
         ]
       }
