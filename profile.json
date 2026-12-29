@@ -223,6 +223,10 @@
   "socials": {
     "items": [
       {
+        "icon": "brand:linkedin",
+        "url": "https://www.linkedin.com/in/rizky-alfianno-476355456"
+      },
+      {
         "icon": "brand:instagram",
         "url": "https://instagram.com/rzky_noo"
       },
