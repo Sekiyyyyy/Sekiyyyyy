@@ -31,7 +31,7 @@
       },
       {
         "icon": "language",
-        "label": "kyverse.my.id"
+        "label": "ikyverse.com"
       }
     ]
   },
@@ -176,10 +176,7 @@
       "Mathrix",
       "Wavly",
       "Cove",
-      "beringin-smart",
-      "AFRS",
-      "project-pkl",
-      "undangan-khitanan"
+      "abyss-aquarium"
     ],
     "overrides": {
       "Quillow": {
@@ -190,9 +187,6 @@
         "text": "Math practice on a chain of 3D toy islands. Seven ways to play.",
         "icon": "deployed_code"
       },
-      "beringin-smart": {
-        "text": "Facility reports for web and mobile, built with Ionic and Laravel."
-      },
       "Wavly": {
         "text": "Music, effortlessly fluid. Streaming for Web, Windows and Android.",
         "icon": "music_note"
@@ -201,15 +195,9 @@
         "text": "Liquid Glass Dynamic Island for Windows 10 / 11, written in pure Rust.",
         "icon": "desktop_windows"
       },
-      "AFRS": {
-        "text": "Facility reporting system built with Laravel and React."
-      },
-      "project-pkl": {
-        "text": "Company profile website for AirNav Indonesia, Medan branch."
-      },
-      "undangan-khitanan": {
-        "text": "Digital invitation website for a khitanan event.",
-        "icon": "mail"
+      "abyss-aquarium": {
+        "text": "Roblox game about diving, harpoons and very silly fish. In development.",
+        "icon": "sports_esports"
       }
     },
     "empty": "No description yet.",
@@ -256,7 +244,7 @@
       {
         "icon": "language",
         "label": "My website",
-        "url": "https://kyverse.my.id",
+        "url": "https://ikyverse.com",
         "style": "filled"
       },
       {
